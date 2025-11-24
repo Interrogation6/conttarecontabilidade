@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "Contabilidade Completa",
+    "description": "Serviço completo de contabilidade empresarial",
+    "category": "Contabilidade",
+    "price": 800,
+    "status": "Ativo",
+    "duration": "Mensal"
+  },
+  {
+    "id": "2",
+    "name": "Declaração de Imposto de Renda",
+    "description": "Elaboração e entrega da declaração de IR pessoa física",
+    "category": "Fiscal",
+    "price": 150,
+    "status": "Ativo",
+    "duration": "Anual"
+  },
+  {
+    "id": "3",
+    "name": "Consultoria Trabalhista",
+    "description": "Consultoria especializada em questões trabalhistas",
+    "category": "Trabalhista",
+    "price": 200,
+    "status": "Ativo",
+    "duration": "Por hora"
+  }
+]

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#1e40af"/>
+  
+  <!-- Calculator/Document icon representing accounting -->
+  <rect x="18" y="14" width="28" height="36" rx="2" fill="#ffffff"/>
+  
+  <!-- Calculator display -->
+  <rect x="21" y="17" width="22" height="8" rx="1" fill="#60a5fa"/>
+  
+  <!-- Calculator buttons grid -->
+  <circle cx="24" cy="31" r="2" fill="#1e40af"/>
+  <circle cx="30" cy="31" r="2" fill="#1e40af"/>
+  <circle cx="36" cy="31" r="2" fill="#1e40af"/>
+  <circle cx="42" cy="31" r="2" fill="#1e40af"/>
+  
+  <circle cx="24" cy="37" r="2" fill="#1e40af"/>
+  <circle cx="30" cy="37" r="2" fill="#1e40af"/>
+  <circle cx="36" cy="37" r="2" fill="#1e40af"/>
+  <circle cx="42" cy="37" r="2" fill="#1e40af"/>
+  
+  <circle cx="24" cy="43" r="2" fill="#1e40af"/>
+  <circle cx="30" cy="43" r="2" fill="#1e40af"/>
+  <circle cx="36" cy="43" r="2" fill="#1e40af"/>
+  <rect x="40" y="41" width="4" height="6" rx="1" fill="#10b981"/>
+  
+  <!-- Letter "C" for Conttare -->
+  <path d="M 29 19 Q 27 19 27 21 L 27 23 Q 27 25 29 25" stroke="#ffffff" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>

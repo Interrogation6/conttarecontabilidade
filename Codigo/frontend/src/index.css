@@ -1,0 +1,247 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Verde Gestão Total Design System */
+    --background: 77 100% 97%; /* #F1F8E9 - Verde muito claro */
+    --foreground: 122 65% 12%; /* #1B5E20 - Verde escuro para texto */
+
+    --card: 0 0% 100%; /* Branco */
+    --card-foreground: 122 65% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 122 65% 12%;
+
+    --primary: 122 43% 33%; /* #2E7D32 - Verde principal */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 120 37% 58%; /* #66BB6A - Verde claro */
+    --secondary-foreground: 122 65% 12%;
+
+    --muted: 77 100% 97%;
+    --muted-foreground: 122 15% 45%;
+
+    --accent: 120 37% 58%;
+    --accent-foreground: 122 65% 12%;
+
+    --success: 120 37% 58%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 20% 85%;
+    --input: 0 0% 100%;
+    --ring: 122 43% 33%;
+
+    --radius: 0.75rem;
+
+    /* Gradientes personalizados */
+    --gradient-primary: linear-gradient(135deg, hsl(122 43% 33%), hsl(120 37% 58%));
+    --gradient-subtle: linear-gradient(180deg, hsl(77 100% 97%), hsl(0 0% 100%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(77 50% 98%));
+
+    /* Sombras elegantes */
+    --shadow-card: 0 4px 20px -4px hsl(122 43% 33% / 0.1);
+    --shadow-elevated: 0 8px 30px -8px hsl(122 43% 33% / 0.15);
+    --shadow-floating: 0 12px 40px -12px hsl(122 43% 33% / 0.2);
+
+    /* Animações suaves */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 122 30% 10%;
+    --foreground: 77 100% 98%;
+
+    --card: 122 22% 14%;
+    --card-foreground: 77 100% 98%;
+
+    --popover: 122 22% 14%;
+    --popover-foreground: 77 100% 98%;
+
+    /* Cores de destaque mais vibrantes para botões */
+    --primary: 120 45% 65%;
+    --primary-foreground: 122 65% 12%;
+
+    --secondary: 120 50% 70%;
+    --secondary-foreground: 122 65% 12%;
+
+    --muted: 122 22% 18%;
+    --muted-foreground: 120 20% 75%;
+
+    --accent: 120 45% 65%;
+    --accent-foreground: 77 100% 98%;
+
+    --success: 120 50% 65%;
+    --success-foreground: 122 65% 12%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Bordas mais visíveis para melhor contraste */
+    --border: 120 30% 35%;
+    --input: 122 22% 14%;
+    --ring: 120 50% 70%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(120 50% 70%), hsl(120 45% 65%));
+    --gradient-subtle: linear-gradient(180deg, hsl(122 30% 10%), hsl(122 22% 14%));
+    --gradient-card: linear-gradient(145deg, hsl(122 22% 14%), hsl(122 18% 17%));
+
+    /* Sombras mais pronunciadas para elementos clicáveis */
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.5);
+    --shadow-elevated: 0 8px 30px -8px hsl(120 50% 70% / 0.2);
+    --shadow-floating: 0 12px 40px -12px hsl(120 50% 70% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background: linear-gradient(135deg, hsl(var(--background)), hsl(77 100% 99%));
+    min-height: 100vh;
+  }
+
+  /* Dark theme background refinement for better depth/contrast */
+  .dark body {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--background) / 1),
+      hsl(122 25% 12% / 1)
+    );
+  }
+
+  /* Scrollbar personalizada */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--secondary));
+  }
+}
+
+@layer components {
+  /* Utilitários para o design system */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-subtle {
+    background: var(--gradient-subtle);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .shadow-floating {
+    box-shadow: var(--shadow-floating);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  /* Melhorias de contraste e indicadores visuais para modo escuro */
+  .dark button:not(:disabled),
+  .dark [role="button"]:not(:disabled),
+  .dark a[href]:not([aria-disabled="true"]) {
+    transition: all 0.2s ease;
+  }
+
+  /* Botões com bordas destacadas no modo escuro (apenas quando não tiverem classes específicas) */
+  .dark button:not(:disabled):not([aria-disabled="true"]):hover:not([class*="shadow-lg"]):not([class*="shadow-md"]),
+  .dark [role="button"]:not(:disabled):not([aria-disabled="true"]):hover {
+    box-shadow: 0 0 0 2px hsl(var(--ring) / 0.5), 0 4px 12px hsl(var(--ring) / 0.3);
+  }
+
+  /* Links com sublinhado mais visível no modo escuro */
+  .dark a:not(button):not([role="button"]):not([class*="underline"]) {
+    position: relative;
+    text-decoration: none;
+  }
+
+  .dark a:not(button):not([role="button"]):not([class*="underline"]):hover {
+    text-decoration: underline;
+    text-decoration-color: hsl(var(--primary));
+    text-underline-offset: 3px;
+    text-decoration-thickness: 2px;
+  }
+
+  /* Cards clicáveis com borda destacada */
+  .dark .gradient-card:hover:not(:disabled),
+  .dark [class*="card"]:hover:not(:disabled) {
+    border-color: hsl(var(--primary) / 0.5) !important;
+    box-shadow: 0 0 0 1px hsl(var(--primary) / 0.3), var(--shadow-elevated) !important;
+  }
+
+  /* Botões outline - reforçar estilos no modo escuro */
+  .dark button.outline:hover:not(:disabled),
+  .dark button[class*="outline"]:hover:not(:disabled) {
+    border-color: hsl(var(--primary)) !important;
+    box-shadow: 0 0 0 2px hsl(var(--primary) / 0.2), 0 4px 12px hsl(var(--primary) / 0.2) !important;
+  }
+
+  /* Botões ghost - adicionar borda no hover */
+  .dark button.ghost:hover:not(:disabled),
+  .dark button[class*="ghost"]:hover:not(:disabled) {
+    background-color: hsl(var(--accent) / 0.2) !important;
+    border: 1px solid hsl(var(--primary) / 0.3) !important;
+  }
+
+  /* Botão secundário - melhorar visual no hover */
+  .dark button[class*="secondary"]:hover:not(:disabled) {
+    border-color: hsl(var(--secondary)) !important;
+    box-shadow: 0 0 0 2px hsl(var(--secondary) / 0.3), 0 4px 12px hsl(var(--secondary) / 0.2) !important;
+  }
+
+  /* Botão primary - glow adicional no hover */
+  .dark button[class*="bg-primary"]:hover:not(:disabled) {
+    box-shadow: 0 0 0 2px hsl(var(--primary) / 0.5), 0 4px 16px hsl(var(--primary) / 0.4) !important;
+    transform: translateY(-1px);
+  }
+
+  /* Focus states mais visíveis */
+  .dark button:focus-visible:not(:disabled),
+  .dark a:focus-visible:not([aria-disabled="true"]),
+  .dark [role="button"]:focus-visible:not(:disabled) {
+    outline: 3px solid hsl(var(--ring)) !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 4px hsl(var(--ring) / 0.3) !important;
+    z-index: 10;
+    position: relative;
+  }
+}

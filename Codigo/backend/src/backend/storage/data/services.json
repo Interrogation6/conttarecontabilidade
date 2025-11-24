@@ -1,0 +1,29 @@
+[
+  {
+    "id": "5e699412-7380-45b3-bb62-c04c735cc9c6",
+    "name": "Teste",
+    "description": "Teste",
+    "category": "Fiscal",
+    "price": 1000,
+    "status": "Inativo",
+    "duration": "Por hora"
+  },
+  {
+    "id": "7d6fb2f4-1e3f-4f40-bd76-6beedac5d337",
+    "name": "Servico",
+    "description": "Servico",
+    "category": "Fiscal",
+    "price": 200000,
+    "status": "Ativo",
+    "duration": "Único"
+  },
+  {
+    "id": "d8a9a3fc-3f3e-4b21-9bcc-145e6f588a2f",
+    "name": "Contabilidade",
+    "description": "2 contadores\nR$20000 de receita\n1 Advogado",
+    "category": "Contabilidade",
+    "price": 5000,
+    "status": "Ativo",
+    "duration": "Anual"
+  }
+]
